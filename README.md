@@ -1,16 +1,39 @@
-## Hi there 👋
+# 🐹 About Me
 
-<!--
-**Reeeid/Reeeid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 自己紹介
+28卒の経営学部経営学科の学生です。
+趣味で**バックエンド開発**や**CTF活動**、**コーポレートセキュリティ**の分野を中心に勉強しています。
 
-Here are some ideas to get you started:
+最近は低レイヤやLinuxの世界に潜り込んで勉強中です。(ついでにcloudstrike Universityの講座も受講中）
+まだまだ初心者の域を脱した「そこそこ」なレベルではありますが、温かく見守っていただけると幸いです！
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 最近はAIを活用して開発をしていますが、コードのチェックや設計を含め、自力でしっかり実装できる最低限のベーススキルは備えています。
+
+---
+
+### 🛠️ スキル
+
+#### 使用している言語・技術
+![My Skills](https://skillicons.dev/icons?i=go,php,java,cs,cpp,js,ts,html,css,linux)
+---
+
+### 🛡️ 資格
+セキュリティやIT全般の知識を体系的に学んでいます。
+
+| 取得年月 | 資格名称 |
+| :--- | :--- |
+| **2024.10** | ITパスポート |
+| **2024.12** | 基本情報技術者試験 (FE) |
+| **2025.04** | 応用情報技術者試験 (AP) |
+| **2025.10** | 情報処理安全確保支援士試験 合格 (SC) |
+
+---
+
+### 🚀 経験
+ハッカソンへの参加や、実務での開発経験があります。
+
+* **KC3HACK 2026** 参加
+* **開発職インターン**（1ヶ月間）
+
+### 🔗 Links
+* 🌐 **Portfolio**: [https://reeeid.github.io/portfolio.github.io/](https://reeeid.github.io/portfolio.github.io/)
